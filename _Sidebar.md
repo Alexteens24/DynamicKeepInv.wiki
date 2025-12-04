@@ -11,6 +11,7 @@
 ### Reference
 - [[Commands]]
 - [[Permissions]]
+- [[Placeholders]]
 
 ### Help
 - [[FAQ]]
