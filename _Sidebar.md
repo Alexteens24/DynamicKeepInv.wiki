@@ -12,6 +12,7 @@
 - [[Commands]]
 - [[Permissions]]
 - [[Placeholders]]
+- [[Stats]]
 
 ### Help
 - [[FAQ]]
